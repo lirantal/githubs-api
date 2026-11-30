@@ -80,3 +80,5 @@ typings/
 .dynamodb/
 
 config.json
+# Changesets release configuration must be committed.
+!/.changeset/config.json
