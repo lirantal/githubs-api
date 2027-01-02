@@ -76,7 +76,7 @@
     "nock": "^11.3.5",
     "open-cli": "^9.0.0",
     "prettier": "^3.9.9",
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.3",
     "markdownlint-cli": "0.50.1",
     "semantic-release": "26.0.1"
